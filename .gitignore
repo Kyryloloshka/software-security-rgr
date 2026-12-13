@@ -1,0 +1,7 @@
+# проміжні файли
+__pycache__/
+*.pyc
+report/preview/
+report/pagemap.json
+# бази даних стенда перегенеровуються під час збірки образів
+*/app/test.db

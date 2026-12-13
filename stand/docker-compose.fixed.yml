@@ -1,0 +1,23 @@
+# Стенд ВИПРАВЛЕНОЇ версії. Порт лише на 127.0.0.1:5051. Секрети подаються
+# через змінні середовища (у коді їх немає).
+name: rgr-stand-fixed
+
+services:
+  vulnapp-fixed:
+    build:
+      context: ../fixed
+      dockerfile: ../stand/Dockerfile
+    image: rgr-vulnapp:fixed
+    container_name: rgr-vulnapp-fixed
+    ports:
+      - "127.0.0.1:5051:5050"
+    environment:
+      APP_PORT: "5050"
+      FLASK_SECRET_KEY: "s3cr3t-flask-key-from-env-not-source-2026"
+      JWT_SIGNING_KEY: "jwt-signing-key-from-env-32bytes-min-2026"
+    networks: [rgr-isolated]
+    restart: "no"
+
+networks:
+  rgr-isolated:
+    driver: bridge

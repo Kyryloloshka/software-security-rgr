@@ -1,0 +1,1063 @@
+{
+  "dependencies": [
+    {
+      "name": "Flask",
+      "version": "3.0.3",
+      "vulns": [
+        {
+          "id": "GHSA-68rp-wp8r-4726",
+          "cve": "CVE-2026-27205",
+          "aliases": [
+            "CVE-2026-27205",
+            "PYSEC-2026-2151"
+          ],
+          "summary": "Flask session does not add `Vary: Cookie` header when accessed in some ways",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "id": "PYSEC-2026-2151",
+          "cve": "CVE-2026-27205",
+          "aliases": [
+            "CVE-2026-27205",
+            "GHSA-68rp-wp8r-4726"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N"
+        }
+      ]
+    },
+    {
+      "name": "Flask-SQLAlchemy",
+      "version": "3.1.1",
+      "vulns": []
+    },
+    {
+      "name": "SQLAlchemy",
+      "version": "2.0.36",
+      "vulns": []
+    },
+    {
+      "name": "Werkzeug",
+      "version": "3.0.6",
+      "vulns": [
+        {
+          "id": "GHSA-29vq-49wr-vm6x",
+          "cve": "CVE-2026-27199",
+          "aliases": [
+            "CVE-2026-27199",
+            "PYSEC-2026-2320"
+          ],
+          "summary": "Werkzeug safe_join() allows Windows special device names",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        },
+        {
+          "id": "GHSA-87hc-h4r5-73f7",
+          "cve": "CVE-2026-21860",
+          "aliases": [
+            "CVE-2026-21860",
+            "PYSEC-2026-2044"
+          ],
+          "summary": "Werkzeug safe_join() allows Windows special device names with compound extensions",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        },
+        {
+          "id": "GHSA-g6x2-hccm-hh4m",
+          "cve": "CVE-2026-102598",
+          "aliases": [
+            "CVE-2026-102598",
+            "PYSEC-2026-4312"
+          ],
+          "summary": "Werkzeug safe_join() allows Windows special device names",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        },
+        {
+          "id": "GHSA-hgf8-39gv-g3f2",
+          "cve": "CVE-2025-66221",
+          "aliases": [
+            "CVE-2025-66221",
+            "PYSEC-2026-2046"
+          ],
+          "summary": "Werkzeug safe_join() allows Windows special device names",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        },
+        {
+          "id": "PYSEC-2026-2044",
+          "cve": "CVE-2026-21860",
+          "aliases": [
+            "CVE-2026-21860",
+            "GHSA-87hc-h4r5-73f7"
+          ],
+          "summary": "Werkzeug safe_join() allows Windows special device names with compound extensions",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        },
+        {
+          "id": "PYSEC-2026-2046",
+          "cve": "CVE-2025-66221",
+          "aliases": [
+            "CVE-2025-66221",
+            "GHSA-hgf8-39gv-g3f2"
+          ],
+          "summary": "Werkzeug safe_join() allows Windows special device names",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        },
+        {
+          "id": "PYSEC-2026-2320",
+          "cve": "CVE-2026-27199",
+          "aliases": [
+            "CVE-2026-27199",
+            "GHSA-29vq-49wr-vm6x"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "id": "PYSEC-2026-4312",
+          "cve": "CVE-2026-102598",
+          "aliases": [
+            "CVE-2026-102598",
+            "GHSA-g6x2-hccm-hh4m"
+          ],
+          "summary": "Werkzeug safe_join() allows Windows special device names",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        }
+      ]
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.5",
+      "vulns": [
+        {
+          "id": "GHSA-cpwx-vrp4-4pq7",
+          "cve": "CVE-2025-27516",
+          "aliases": [
+            "CVE-2025-27516",
+            "PYSEC-2026-1471"
+          ],
+          "summary": "Jinja2 vulnerable to sandbox breakout through attr filter selecting format method",
+          "cvss": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "id": "PYSEC-2026-1471",
+          "cve": "CVE-2025-27516",
+          "aliases": [
+            "CVE-2025-27516",
+            "GHSA-cpwx-vrp4-4pq7"
+          ],
+          "summary": "Jinja2 vulnerable to sandbox breakout through attr filter selecting format method",
+          "cvss": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ]
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.2",
+      "vulns": []
+    },
+    {
+      "name": "itsdangerous",
+      "version": "2.2.0",
+      "vulns": []
+    },
+    {
+      "name": "click",
+      "version": "8.1.7",
+      "vulns": []
+    },
+    {
+      "name": "PyJWT",
+      "version": "2.10.1",
+      "vulns": [
+        {
+          "id": "GHSA-2gx3-rcp4-g85q",
+          "cve": "CVE-2026-101917",
+          "aliases": [
+            "CVE-2026-101917",
+            "PYSEC-2026-4140"
+          ],
+          "summary": "PyJWT: PyJWKClient still amplifies unauthenticated JWKS fetches on unknown kid values (incomplete fix of CVE-2026-48524)",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "id": "GHSA-42vr-xj54-vc7v",
+          "cve": "CVE-2026-101918",
+          "aliases": [
+            "CVE-2026-101918",
+            "PYSEC-2026-4141"
+          ],
+          "summary": "PyJWT: Unauthenticated RecursionError DoS in pre-verification payload parse (PyJWKClient.get_signing_key_from_jwt / verify_signature=False)",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "id": "GHSA-752w-5fwx-jx9f",
+          "cve": "CVE-2026-32597",
+          "aliases": [
+            "CVE-2026-32597",
+            "PYSEC-2026-120"
+          ],
+          "summary": "PyJWT accepts unknown `crit` header extensions",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+        },
+        {
+          "id": "GHSA-993g-76c3-p5m4",
+          "cve": "CVE-2026-48522",
+          "aliases": [
+            "CVE-2026-48522",
+            "PYSEC-2026-175"
+          ],
+          "summary": "PyJWKClient: missing scheme allowlist enables CVE-2024-21643-class SSRF + token forgery via file://, ftp://, data: schemes",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N"
+        },
+        {
+          "id": "GHSA-9v7f-9g4p-ffgj",
+          "cve": "CVE-2026-102267",
+          "aliases": [
+            "CVE-2026-102267",
+            "PYSEC-2026-4144"
+          ],
+          "summary": "PyJWT: PyJWKClient follows redirects when fetching JWKS",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "id": "GHSA-ffc3-869f-jxw9",
+          "cve": "CVE-2026-102268",
+          "aliases": [
+            "CVE-2026-102268",
+            "PYSEC-2026-4145"
+          ],
+          "summary": "PyJWT: Asymmetric-PEM detection bypass: whitespace/line-ending-mutated public keys skip the HS/asymmetric confusion guard",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "id": "GHSA-fhv5-28vv-h8m8",
+          "cve": "CVE-2026-48524",
+          "aliases": [
+            "CVE-2026-48524",
+            "PYSEC-2026-177"
+          ],
+          "summary": "PyJWKClient unbounded JWKS endpoint requests via attacker-controlled kid values (DoS)",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "id": "GHSA-hxm8-2xgr-2p9m",
+          "cve": "CVE-2026-102269",
+          "aliases": [
+            "CVE-2026-102269",
+            "PYSEC-2026-4147"
+          ],
+          "summary": "PyJWT: Non-canonical signature segments enable raw-token revocation bypass",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+        },
+        {
+          "id": "GHSA-jq35-7prp-9v3f",
+          "cve": "CVE-2026-48523",
+          "aliases": [
+            "CVE-2026-48523",
+            "PYSEC-2026-176"
+          ],
+          "summary": "PyJWT: Algorithm allow-list bypass when decoding with `PyJWK` / `PyJWKClient` keys",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+        },
+        {
+          "id": "GHSA-jwrc-g2q2-pq5p",
+          "cve": "CVE-2026-102270",
+          "aliases": [
+            "CVE-2026-102270",
+            "PYSEC-2026-4148"
+          ],
+          "summary": "PyJWT: ReDoS vulnerability when calling the `is_pem_format` function.",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "id": "GHSA-p4g4-x82p-q773",
+          "cve": "CVE-2026-102271",
+          "aliases": [
+            "CVE-2026-102271",
+            "PYSEC-2026-4149"
+          ],
+          "summary": "PyJWT: Public keys in DER form are accepted as HMAC secrets, bypassing the CVE-2022-29217 guard",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "id": "GHSA-pxh4-856f-4h89",
+          "cve": "GHSA-pxh4-856f-4h89",
+          "aliases": [],
+          "summary": "PyJWT: HS256/384/512 verify accepts empty HMAC key via oct JWK (PyJWK/PyJWKClient) enabling token forgery",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "id": "GHSA-w6j9-cwv2-h6wq",
+          "cve": "CVE-2026-102274",
+          "aliases": [
+            "CVE-2026-102274",
+            "PYSEC-2026-4152"
+          ],
+          "summary": "PyJWT: Malformed RSA JWK aborts parsing of an entire JWK Set",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "id": "GHSA-w7vc-732c-9m39",
+          "cve": "CVE-2026-48525",
+          "aliases": [
+            "CVE-2026-48525",
+            "PYSEC-2026-178"
+          ],
+          "summary": "PyJWT: Unauthenticated DoS via unbounded Base64URL decoding of unused payload segment in b64=false detached JWS",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "id": "GHSA-x33g-cr3x-6449",
+          "cve": "CVE-2026-102275",
+          "aliases": [
+            "CVE-2026-102275",
+            "PYSEC-2026-4183"
+          ],
+          "summary": "PyJWT accepts inconsistent OKP x/d JWKs, causing public/private key identity confusion",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:N"
+        },
+        {
+          "id": "GHSA-xgmm-8j9v-c9wx",
+          "cve": "CVE-2026-48526",
+          "aliases": [
+            "CVE-2026-48526",
+            "PYSEC-2026-179"
+          ],
+          "summary": "PyJWT: Public-key JWK accepted as HMAC secret enables forged HS256 tokens when mixed families are allowed",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "id": "PYSEC-2025-183",
+          "cve": "CVE-2025-45768",
+          "aliases": [
+            "CVE-2025-45768"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H"
+        },
+        {
+          "id": "PYSEC-2026-120",
+          "cve": "CVE-2026-32597",
+          "aliases": [
+            "CVE-2026-32597",
+            "GHSA-752w-5fwx-jx9f"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+        },
+        {
+          "id": "PYSEC-2026-175",
+          "cve": "CVE-2026-48522",
+          "aliases": [
+            "CVE-2026-48522",
+            "GHSA-993g-76c3-p5m4"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N"
+        },
+        {
+          "id": "PYSEC-2026-176",
+          "cve": "CVE-2026-48523",
+          "aliases": [
+            "CVE-2026-48523",
+            "GHSA-jq35-7prp-9v3f"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+        },
+        {
+          "id": "PYSEC-2026-177",
+          "cve": "CVE-2026-48524",
+          "aliases": [
+            "CVE-2026-48524",
+            "GHSA-fhv5-28vv-h8m8"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "id": "PYSEC-2026-178",
+          "cve": "CVE-2026-48525",
+          "aliases": [
+            "CVE-2026-48525",
+            "GHSA-w7vc-732c-9m39"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "id": "PYSEC-2026-179",
+          "cve": "CVE-2026-48526",
+          "aliases": [
+            "CVE-2026-48526",
+            "GHSA-xgmm-8j9v-c9wx"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "id": "PYSEC-2026-4140",
+          "cve": "CVE-2026-101917",
+          "aliases": [
+            "CVE-2026-101917",
+            "GHSA-2gx3-rcp4-g85q"
+          ],
+          "summary": "PyJWT: PyJWKClient still amplifies unauthenticated JWKS fetches on unknown kid values (incomplete fix of CVE-2026-48524)",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "id": "PYSEC-2026-4141",
+          "cve": "CVE-2026-101918",
+          "aliases": [
+            "CVE-2026-101918",
+            "GHSA-42vr-xj54-vc7v"
+          ],
+          "summary": "PyJWT: Unauthenticated RecursionError DoS in pre-verification payload parse (PyJWKClient.get_signing_key_from_jwt / verify_signature=False)",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "id": "PYSEC-2026-4144",
+          "cve": "CVE-2026-102267",
+          "aliases": [
+            "CVE-2026-102267",
+            "GHSA-9v7f-9g4p-ffgj"
+          ],
+          "summary": "PyJWT: PyJWKClient follows redirects when fetching JWKS",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "id": "PYSEC-2026-4145",
+          "cve": "CVE-2026-102268",
+          "aliases": [
+            "CVE-2026-102268",
+            "GHSA-ffc3-869f-jxw9"
+          ],
+          "summary": "PyJWT: Asymmetric-PEM detection bypass: whitespace/line-ending-mutated public keys skip the HS/asymmetric confusion guard",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "id": "PYSEC-2026-4147",
+          "cve": "CVE-2026-102269",
+          "aliases": [
+            "CVE-2026-102269",
+            "GHSA-hxm8-2xgr-2p9m"
+          ],
+          "summary": "PyJWT: Non-canonical signature segments enable raw-token revocation bypass",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+        },
+        {
+          "id": "PYSEC-2026-4148",
+          "cve": "CVE-2026-102270",
+          "aliases": [
+            "CVE-2026-102270",
+            "GHSA-jwrc-g2q2-pq5p"
+          ],
+          "summary": "PyJWT: ReDoS vulnerability when calling the `is_pem_format` function.",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "id": "PYSEC-2026-4149",
+          "cve": "CVE-2026-102271",
+          "aliases": [
+            "CVE-2026-102271",
+            "GHSA-p4g4-x82p-q773"
+          ],
+          "summary": "PyJWT: Public keys in DER form are accepted as HMAC secrets, bypassing the CVE-2022-29217 guard",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "id": "PYSEC-2026-4152",
+          "cve": "CVE-2026-102274",
+          "aliases": [
+            "CVE-2026-102274",
+            "GHSA-w6j9-cwv2-h6wq"
+          ],
+          "summary": "PyJWT: Malformed RSA JWK aborts parsing of an entire JWK Set",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "id": "PYSEC-2026-4183",
+          "cve": "CVE-2026-102275",
+          "aliases": [
+            "CVE-2026-102275",
+            "GHSA-x33g-cr3x-6449"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N"
+        }
+      ]
+    },
+    {
+      "name": "Faker",
+      "version": "33.1.0",
+      "vulns": []
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.2",
+      "vulns": []
+    },
+    {
+      "name": "tornado",
+      "version": "6.4.2",
+      "vulns": [
+        {
+          "id": "GHSA-3hv7-mjh2-fv65",
+          "cve": "CVE-2026-103261",
+          "aliases": [
+            "CVE-2026-103261"
+          ],
+          "summary": "Tornado: Unbounded query-string argument count allows event-loop-stalling DoS",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "id": "GHSA-3x9g-8vmp-wqvf",
+          "cve": "CVE-2026-49853",
+          "aliases": [
+            "CVE-2026-49853",
+            "PYSEC-2026-3387"
+          ],
+          "summary": "Tornado: Authorization header forwarded across cross-origin redirects in SimpleAsyncHTTPClient",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N"
+        },
+        {
+          "id": "GHSA-5cjw-f85j-cv6r",
+          "cve": "CVE-2026-126347",
+          "aliases": [
+            "CVE-2026-126347"
+          ],
+          "summary": "Tornado: Open redirect via triple-slash redirect paths",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N"
+        },
+        {
+          "id": "GHSA-78cv-mqj4-43f7",
+          "cve": "CVE-2026-35536",
+          "aliases": [
+            "CVE-2026-35536",
+            "GHSA-fqwm-6jpj-5wxc",
+            "PYSEC-2026-2287"
+          ],
+          "summary": "Tornado has incomplete validation of cookie attributes",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N"
+        },
+        {
+          "id": "GHSA-7cx3-6m66-7c5m",
+          "cve": "CVE-2025-47287",
+          "aliases": [
+            "CVE-2025-47287",
+            "PYSEC-2026-1974"
+          ],
+          "summary": "Tornado vulnerable to excessive logging caused by malformed multipart form data",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "id": "GHSA-8423-8fgw-73vq",
+          "cve": "CVE-2026-91990",
+          "aliases": [
+            "CVE-2026-91990"
+          ],
+          "summary": "tornado: multipart split() creates huge temp list before max_parts check -> memory amplification DoS (httputil.py:34)",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        },
+        {
+          "id": "GHSA-c2m8-h5v5-343r",
+          "cve": "CVE-2026-103263",
+          "aliases": [
+            "CVE-2026-103263"
+          ],
+          "summary": "Tornado: StaticFileHandler follows symlinks outside static root (path traversal)",
+          "cvss": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "id": "GHSA-c98p-7wgm-6p64",
+          "cve": "CVE-2025-67725",
+          "aliases": [
+            "CVE-2025-67725",
+            "PYSEC-2025-266"
+          ],
+          "summary": "Tornado: Quadratic DoS via Repeated Header Coalescing",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "id": "GHSA-chx6-46f5-w4vp",
+          "cve": "CVE-2026-103262",
+          "aliases": [
+            "CVE-2026-103262"
+          ],
+          "summary": "tornado: CurlAsyncHTTPClient enforces no response-size limit — decompression bomb drives unbounded memory accumulation to OOM",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "id": "GHSA-cx3h-4qpv-8hc9",
+          "cve": "CVE-2026-49854",
+          "aliases": [
+            "CVE-2026-49854",
+            "PYSEC-2026-3388"
+          ],
+          "summary": "Tornado has out-of-bounds memory access via C extension",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        },
+        {
+          "id": "GHSA-fqwm-6jpj-5wxc",
+          "cve": "CVE-2026-35536",
+          "aliases": [
+            "CVE-2026-35536",
+            "GHSA-78cv-mqj4-43f7",
+            "PYSEC-2026-2287"
+          ],
+          "summary": "Tornado has cookie attribute injection via .RequestHandler.set_cookie",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+        },
+        {
+          "id": "GHSA-jhmp-mqwm-3gq8",
+          "cve": "CVE-2025-67726",
+          "aliases": [
+            "CVE-2025-67726",
+            "PYSEC-2025-267"
+          ],
+          "summary": "Tornado: Quadratic DoS via Crafted Multipart Parameters",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "id": "GHSA-mgf9-4vpg-hj56",
+          "cve": "CVE-2026-49855",
+          "aliases": [
+            "CVE-2026-49855",
+            "PYSEC-2026-3389"
+          ],
+          "summary": "tornado AsyncHTTPClient accumulates decompressed chunks without size limit (gzip bomb)",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "id": "GHSA-mpf4-983q-p7j4",
+          "cve": "CVE-2026-82397",
+          "aliases": [
+            "CVE-2026-82397",
+            "PYSEC-2026-3928"
+          ],
+          "summary": "Tornado: Urlencoded body parsing omits max_num_fields, so one request can stall the event loop",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "id": "GHSA-pcg2-g6cj-q92c",
+          "cve": "CVE-2026-116577",
+          "aliases": [
+            "CVE-2026-116577"
+          ],
+          "summary": "Tornado: Quadratic CPU usage when parsing HTTP headers with line folding",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "id": "GHSA-pr2v-jx2c-wg9f",
+          "cve": "CVE-2025-67724",
+          "aliases": [
+            "CVE-2025-67724",
+            "PYSEC-2025-265"
+          ],
+          "summary": "Tornado vulnerable to Header Injection and XSS via reason argument",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N"
+        },
+        {
+          "id": "GHSA-pw6j-qg29-8w7f",
+          "cve": "CVE-2026-91992",
+          "aliases": [
+            "CVE-2026-91992"
+          ],
+          "summary": "Tornado: CurlAsyncHTTPClient leaks per-request credentials on handle reuse",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "id": "GHSA-pw9p-v7r6-gx4p",
+          "cve": "CVE-2026-116578",
+          "aliases": [
+            "CVE-2026-116578"
+          ],
+          "summary": "Tornado: Open redirect in RedirectHandler via protocol-relative URLs",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:N/VI:N/VA:N/SC:N/SI:L/SA:N"
+        },
+        {
+          "id": "GHSA-qjxf-f2mg-c6mc",
+          "cve": "CVE-2026-31958",
+          "aliases": [
+            "CVE-2026-31958",
+            "PYSEC-2026-140"
+          ],
+          "summary": "Tornado is vulnerable to DoS due to too many multipart parts",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "id": "GHSA-r4j5-9xpp-3985",
+          "cve": "CVE-2026-115927",
+          "aliases": [
+            "CVE-2026-115927"
+          ],
+          "summary": "Tornado: Event loop blocking and excess memory use from chunked bodies with many small chunks",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "id": "PYSEC-2025-265",
+          "cve": "CVE-2025-67724",
+          "aliases": [
+            "CVE-2025-67724",
+            "GHSA-pr2v-jx2c-wg9f"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "id": "PYSEC-2025-266",
+          "cve": "CVE-2025-67725",
+          "aliases": [
+            "CVE-2025-67725",
+            "GHSA-c98p-7wgm-6p64"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "id": "PYSEC-2025-267",
+          "cve": "CVE-2025-67726",
+          "aliases": [
+            "CVE-2025-67726",
+            "GHSA-jhmp-mqwm-3gq8"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "id": "PYSEC-2026-140",
+          "cve": "CVE-2026-31958",
+          "aliases": [
+            "CVE-2026-31958",
+            "GHSA-qjxf-f2mg-c6mc"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "id": "PYSEC-2026-1974",
+          "cve": "CVE-2025-47287",
+          "aliases": [
+            "CVE-2025-47287",
+            "GHSA-7cx3-6m66-7c5m"
+          ],
+          "summary": "Tornado vulnerable to excessive logging caused by malformed multipart form data",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "id": "PYSEC-2026-2287",
+          "cve": "CVE-2026-35536",
+          "aliases": [
+            "CVE-2026-35536",
+            "GHSA-78cv-mqj4-43f7",
+            "GHSA-fqwm-6jpj-5wxc"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        },
+        {
+          "id": "PYSEC-2026-3387",
+          "cve": "CVE-2026-49853",
+          "aliases": [
+            "CVE-2026-49853",
+            "GHSA-3x9g-8vmp-wqvf"
+          ],
+          "summary": "Tornado: Authorization header forwarded across cross-origin redirects in SimpleAsyncHTTPClient",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N"
+        },
+        {
+          "id": "PYSEC-2026-3388",
+          "cve": "CVE-2026-49854",
+          "aliases": [
+            "CVE-2026-49854",
+            "GHSA-cx3h-4qpv-8hc9"
+          ],
+          "summary": "Tornado has out-of-bounds memory access via C extension",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        },
+        {
+          "id": "PYSEC-2026-3389",
+          "cve": "CVE-2026-49855",
+          "aliases": [
+            "CVE-2026-49855",
+            "GHSA-mgf9-4vpg-hj56"
+          ],
+          "summary": "tornado AsyncHTTPClient accumulates decompressed chunks without size limit (gzip bomb)",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "id": "PYSEC-2026-3928",
+          "cve": "CVE-2026-82397",
+          "aliases": [
+            "CVE-2026-82397",
+            "GHSA-mpf4-983q-p7j4"
+          ],
+          "summary": "Tornado: Urlencoded body parsing omits max_num_fields, so one request can stall the event loop",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ]
+    },
+    {
+      "name": "requests",
+      "version": "2.32.3",
+      "vulns": [
+        {
+          "id": "GHSA-9hjg-9r4m-mvj7",
+          "cve": "CVE-2024-47081",
+          "aliases": [
+            "CVE-2024-47081",
+            "PYSEC-2026-1872"
+          ],
+          "summary": "Requests vulnerable to .netrc credentials leak via malicious URLs",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N"
+        },
+        {
+          "id": "GHSA-gc5v-m9x4-r6x2",
+          "cve": "CVE-2026-25645",
+          "aliases": [
+            "CVE-2026-25645",
+            "PYSEC-2026-2275"
+          ],
+          "summary": "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function",
+          "cvss": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:H/A:N"
+        },
+        {
+          "id": "PYSEC-2026-1872",
+          "cve": "CVE-2024-47081",
+          "aliases": [
+            "CVE-2024-47081",
+            "GHSA-9hjg-9r4m-mvj7"
+          ],
+          "summary": "Requests vulnerable to .netrc credentials leak via malicious URLs",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N"
+        },
+        {
+          "id": "PYSEC-2026-2275",
+          "cve": "CVE-2026-25645",
+          "aliases": [
+            "CVE-2026-25645",
+            "GHSA-gc5v-m9x4-r6x2"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N"
+        }
+      ]
+    },
+    {
+      "name": "urllib3",
+      "version": "2.2.3",
+      "vulns": [
+        {
+          "id": "GHSA-2xpw-w6gg-jr37",
+          "cve": "CVE-2025-66471",
+          "aliases": [
+            "CVE-2025-66471",
+            "PYSEC-2026-1994"
+          ],
+          "summary": "urllib3 streaming API improperly handles highly compressed data",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H"
+        },
+        {
+          "id": "GHSA-38jv-5279-wg99",
+          "cve": "CVE-2026-21441",
+          "aliases": [
+            "CVE-2026-21441",
+            "PYSEC-2026-1996"
+          ],
+          "summary": "Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API)",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H"
+        },
+        {
+          "id": "GHSA-48p4-8xcf-vxj5",
+          "cve": "CVE-2025-50182",
+          "aliases": [
+            "CVE-2025-50182",
+            "PYSEC-2026-1997"
+          ],
+          "summary": "urllib3 does not control redirects in browsers and Node.js",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "id": "GHSA-8988-9cw3-xx77",
+          "cve": "CVE-2026-97687",
+          "aliases": [
+            "CVE-2026-97687",
+            "PYSEC-2026-4175"
+          ],
+          "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "id": "GHSA-gm62-xv2j-4w53",
+          "cve": "CVE-2025-66418",
+          "aliases": [
+            "CVE-2025-66418",
+            "PYSEC-2026-1998"
+          ],
+          "summary": "urllib3 allows an unbounded number of links in the decompression chain",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H"
+        },
+        {
+          "id": "GHSA-pq67-6m6q-mj2v",
+          "cve": "CVE-2025-50181",
+          "aliases": [
+            "CVE-2025-50181",
+            "PYSEC-2026-1999"
+          ],
+          "summary": "urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "id": "GHSA-qccp-gfcp-xxvc",
+          "cve": "CVE-2026-44431",
+          "aliases": [
+            "CVE-2026-44431",
+            "PYSEC-2026-141"
+          ],
+          "summary": "urllib3: Sensitive headers forwarded across origins in proxied low-level redirects",
+          "cvss": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "id": "GHSA-vxq7-64xx-v4gw",
+          "cve": "CVE-2026-97689",
+          "aliases": [
+            "CVE-2026-97689",
+            "PYSEC-2026-4177"
+          ],
+          "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H"
+        },
+        {
+          "id": "PYSEC-2026-141",
+          "cve": "CVE-2026-44431",
+          "aliases": [
+            "CVE-2026-44431",
+            "GHSA-qccp-gfcp-xxvc"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        },
+        {
+          "id": "PYSEC-2026-1994",
+          "cve": "CVE-2025-66471",
+          "aliases": [
+            "CVE-2025-66471",
+            "GHSA-2xpw-w6gg-jr37"
+          ],
+          "summary": "urllib3 streaming API improperly handles highly compressed data",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H"
+        },
+        {
+          "id": "PYSEC-2026-1996",
+          "cve": "CVE-2026-21441",
+          "aliases": [
+            "CVE-2026-21441",
+            "GHSA-38jv-5279-wg99"
+          ],
+          "summary": "Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API)",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H"
+        },
+        {
+          "id": "PYSEC-2026-1997",
+          "cve": "CVE-2025-50182",
+          "aliases": [
+            "CVE-2025-50182",
+            "GHSA-48p4-8xcf-vxj5"
+          ],
+          "summary": "urllib3 does not control redirects in browsers and Node.js",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "id": "PYSEC-2026-1998",
+          "cve": "CVE-2025-66418",
+          "aliases": [
+            "CVE-2025-66418",
+            "GHSA-gm62-xv2j-4w53"
+          ],
+          "summary": "urllib3 allows an unbounded number of links in the decompression chain",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H"
+        },
+        {
+          "id": "PYSEC-2026-1999",
+          "cve": "CVE-2025-50181",
+          "aliases": [
+            "CVE-2025-50181",
+            "GHSA-pq67-6m6q-mj2v"
+          ],
+          "summary": "urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation",
+          "cvss": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "id": "PYSEC-2026-4175",
+          "cve": "CVE-2026-97687",
+          "aliases": [
+            "CVE-2026-97687",
+            "GHSA-8988-9cw3-xx77"
+          ],
+          "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "id": "PYSEC-2026-4177",
+          "cve": "CVE-2026-97689",
+          "aliases": [
+            "CVE-2026-97689",
+            "GHSA-vxq7-64xx-v4gw"
+          ],
+          "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H"
+        }
+      ]
+    },
+    {
+      "name": "certifi",
+      "version": "2024.8.30",
+      "vulns": [
+        {
+          "id": "GHSA-6q48-6c7w-9gw2",
+          "cve": "CVE-2026-144304",
+          "aliases": [
+            "CVE-2026-144304",
+            "PYSEC-2026-4320"
+          ],
+          "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys",
+          "cvss": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "id": "PYSEC-2026-4320",
+          "cve": "CVE-2026-144304",
+          "aliases": [
+            "CVE-2026-144304",
+            "GHSA-6q48-6c7w-9gw2"
+          ],
+          "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys",
+          "cvss": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N"
+        }
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "3.10",
+      "vulns": [
+        {
+          "id": "GHSA-65pc-fj4g-8rjx",
+          "cve": "CVE-2026-45409",
+          "aliases": [
+            "CVE-2026-45409",
+            "PYSEC-2026-215"
+          ],
+          "summary": "Internationalized Domain Names in Applications (IDNA): Specially crafted inputs to idna.encode() can bypass CVE-2024-3651 fix",
+          "cvss": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        },
+        {
+          "id": "PYSEC-2026-215",
+          "cve": "CVE-2026-45409",
+          "aliases": [
+            "CVE-2026-45409",
+            "GHSA-65pc-fj4g-8rjx"
+          ],
+          "summary": "",
+          "cvss": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      ]
+    }
+  ]
+}

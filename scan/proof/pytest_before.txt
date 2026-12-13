@@ -1,0 +1,20 @@
+E       AssertionError: YAML-пейлоад виконав команду ОС (десеріалізація небезпечна)
+E       assert 'RGR-YAML-RCE-PROOF' not in '<html>\n<he...dy>\n</html>'
+E         
+E         'RGR-YAML-RCE-PROOF' is contained here:
+E           p>
+E           		&#34;RGR-YAML-RCE-PROOF\n&#34;
+E             	</p>
+E           <!--      
+E                    <input type = "file" name = "file" />...
+E         
+E         ...Full output truncated, use '-vv' to show
+
+../tests/test_security.py:79: AssertionError
+=========================== short test summary info ============================
+FAILED ../tests/test_security.py::test_v1_jwt_signature_enforced - AssertionE...
+FAILED ../tests/test_security.py::test_v2_token_forgery_rejected - AssertionE...
+FAILED ../tests/test_security.py::test_v4_sql_injection_blocked - AssertionEr...
+FAILED ../tests/test_security.py::test_v5_ssti_not_evaluated - AssertionError...
+FAILED ../tests/test_security.py::test_v6_yaml_safe_load - AssertionError: YA...
+5 failed, 1 passed in 0.35s

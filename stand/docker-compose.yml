@@ -1,0 +1,23 @@
+# Ізольований стенд РГР. Навмисно вразливий застосунок (ціль аудиту, варіант 4).
+# Порт публікується ВИКЛЮЧНО на 127.0.0.1. Мережа без маршруту назовні не
+# робиться (застосунку потрібен лише локальний доступ); жодних дій до сторонніх
+# систем. Запуск лише в цьому контейнері (ст. 361-363-1 КК України).
+name: rgr-stand
+
+services:
+  vulnapp:
+    build:
+      context: ../target
+      dockerfile: ../stand/Dockerfile
+    image: rgr-vulnapp:baseline
+    container_name: rgr-vulnapp
+    ports:
+      - "127.0.0.1:5050:5050"
+    environment:
+      APP_PORT: "5050"
+    networks: [rgr-isolated]
+    restart: "no"
+
+networks:
+  rgr-isolated:
+    driver: bridge

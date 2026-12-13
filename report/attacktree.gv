@@ -1,0 +1,35 @@
+digraph AttackTree {
+  rankdir=TB;
+  fontname="Liberation Sans"; fontsize=11;
+  node [fontname="Liberation Sans", fontsize=10, shape=box];
+  edge [fontname="Liberation Sans", fontsize=9];
+
+  goal [label="МЕТА: отримати персональні дані клієнтів\n(номери платіжних карток)", style=filled, fillcolor="#ffd9d9"];
+
+  or1 [label="[OR]", shape=diamond, width=0.3, height=0.3];
+  goal -> or1;
+
+  // Гілка 1: обхід перевірки токена
+  a1 [label="Г1. Обхід автентифікації за токеном (V1, CWE-347)"];
+  a1a [label="Сформувати будь-який\nструктурно валідний JWT"];
+  a1b [label="GET /get/<id>: підпис\nне перевіряється -> 200 + CCN"];
+  or1 -> a1; a1 -> a1a -> a1b;
+
+  // Гілка 2: підробка дійсного токена відомим ключем
+  a2 [label="Г2. Підробка дійсного токена (V2/V3, CWE-321/798)"];
+  a2a [label="Прочитати ключ 'secret'\nз вихідного коду"];
+  a2b [label="Підписати токен (iss=we45)\n-> /fetch/customer приймає"];
+  or1 -> a2; a2 -> a2a -> a2b;
+
+  // Гілка 3: ін'єкція в пошуку
+  a3 [label="Г3. SQL-ін'єкція у /search (V4, CWE-89)"];
+  a3a [label="Отримати токен (Г1 або Г2)"];
+  a3b [label="search = ' OR '1'='1\n-> вивантаження всіх рядків"];
+  or1 -> a3; a3 -> a3a -> a3b;
+
+  // Гілка 4: виконання коду
+  a4 [label="Г4. Віддалене виконання коду (V5/V6, CWE-94/502)"];
+  a4a [label="SSTI {{...}} у 404 або\nYAML !!python/object"];
+  a4b [label="Виконати команду ОС,\nпрочитати БД напряму"];
+  or1 -> a4; a4 -> a4a -> a4b;
+}

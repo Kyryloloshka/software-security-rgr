@@ -1,0 +1,17 @@
+# Доповнення до типового набору gitleaks: правила під жорстко закодовані
+# секрети Flask/JWT, які низькоентропійний базовий набір не позначає.
+title = "RGR custom secret rules"
+[extend]
+useDefault = true
+
+[[rules]]
+id = "flask-secret-key"
+description = "Hardcoded Flask secret_key"
+regex = '''(?i)secret_key\s*=\s*['"][^'"]{6,}['"]'''
+keywords = ["secret_key"]
+
+[[rules]]
+id = "hardcoded-hmac-key"
+description = "Hardcoded HMAC/JWT signing key in app config"
+regex = '''(?i)SECRET_KEY_HMAC[0-9_]*['"]\]\s*=\s*['"][^'"]+['"]'''
+keywords = ["SECRET_KEY_HMAC"]

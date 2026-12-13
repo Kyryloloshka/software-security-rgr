@@ -1,0 +1,34 @@
+digraph DFD {
+  rankdir=LR;
+  fontname="Liberation Sans"; fontsize=11;
+  node [fontname="Liberation Sans", fontsize=10];
+  edge [fontname="Liberation Sans", fontsize=9];
+
+  // Зовнішні сутності
+  node [shape=box, style=bold];
+  user  [label="Клієнт\n(легітимний\nкористувач)"];
+  attacker [label="Порушник\n(зовнішній)", color="firebrick", fontcolor="firebrick"];
+
+  // Процеси
+  node [shape=ellipse, style=solid, color=black, fontcolor=black];
+  app   [label="P1. Flask-застосунок\n(Tornado WSGI)\n/login /search /get\n/fetch /yaml_hammer"];
+
+  // Сховища даних
+  node [shape=box, style="filled", fillcolor="#eeeeee"];
+  db    [label="D1. SQLite test.db\n(users; customers:\nПІБ, email, CCN)"];
+  fs    [label="D2. Файли /Files\n(вивантаження YAML)"];
+
+  // Потоки
+  user -> app [label="логін/пароль, JWT,\nпошуковий запит, URL"];
+  app  -> user [label="JWT-токен,\nдані клієнта (CCN)"];
+  attacker -> app [label="підроблений JWT,\n' OR '1'='1,\n{{7*7}}, YAML-пейлоад", color="firebrick", fontcolor="firebrick"];
+  app  -> db [label="SQL (конкатенація)"];
+  db   -> app [label="рядки клієнтів"];
+  app  -> fs [label="save(file)"];
+  fs   -> app [label="yaml.load(вміст)"];
+
+  // Межі довіри (кластери)
+  subgraph cluster_net { label="Межа довіри: мережа / Інтернет"; style=dashed; color=gray40; user; attacker; }
+  subgraph cluster_app { label="Межа довіри: контейнер застосунку (127.0.0.1)"; style=dashed; color=gray40; app; fs; }
+  subgraph cluster_db  { label="Межа довіри: сховище"; style=dashed; color=gray40; db; }
+}

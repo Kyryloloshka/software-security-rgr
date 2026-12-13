@@ -1,0 +1,31 @@
+Run started:2026-12-13 11:34:36.066120+00:00
+
+Test results:
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: /mnt/d/progs/software-security/rgr/fixed/app/app.py:241:15
+240	        f = request.files['file']
+241	        rand = random.randint(1, 100)
+242	        fname = str(rand) + secure_filename(f.filename)
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 200
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 1
+		Medium: 0
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 1
+Files skipped (0):
